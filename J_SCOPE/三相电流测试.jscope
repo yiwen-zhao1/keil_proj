@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<JScopeProject>
+    <FileVersion major="1" minor="1" />
+    <Project>
+        <Configuration>
+            <JLink>
+                <Options Connection="1" IsRTTSession="0" IsRTTWithTimeStamp="0" SamplingPeriod="1" SerialNo="0" JTAG_IRPre="0" JTAG_DRPre="0" IP="" TargetDevice="GD32F303CB" TargetInterface="SWD" InterfaceSpeed="4000" />
+            </JLink>
+            <ElfFile Name="E:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj\Objects\22166-p11.axf" />
+            <Scope>
+                <Options TimeResolutionUs="1000000" />
+            </Scope>
+            <Trigger>
+                <Options Level="0" Symbol="targetSpeed" On="0" Auto="0" Rise="0" Fall="0" />
+            </Trigger>
+        </Configuration>
+        <Windows>
+            <Graph Show="1" />
+            <Watch Show="1" />
+        </Windows>
+        <SelectedSymbols>
+            <Symbol>
+                <Options Name="s_tagetIq" Address="0x20000A04" Type="int" TypeID="12" Size="4" GraphColorRed="85" GraphColorGreen="85" GraphColorBlue="255" YMinSampled="-800" YMaxSampled="1.67772e+07" YAvgSampled="733.584" Offset="4" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="300" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".s_tagetIq" />
+            </Symbol>
+            <Symbol>
+                <Options Name="targetSpeed" Address="0x20000A14" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="255" GraphColorBlue="127" YMinSampled="-6960" YMaxSampled="2.14748e+09" YAvgSampled="25643.1" Offset="8" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="3000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".stMotorCtrl.targetSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="FilterAve" Address="0x20000120" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="0" YMinSampled="-7166" YMaxSampled="1.67772e+07" YAvgSampled="218.494" Offset="12" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="3000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\hall.c" DrawStyle="0" NameWithParents=".s_aveSpeedRPM.FilterAve" />
+            </Symbol>
+            <Symbol>
+                <Options Name="UqRef" Address="0x20000990" Type="int" TypeID="12" Size="4" GraphColorRed="85" GraphColorGreen="255" GraphColorBlue="127" YMinSampled="-34768" YMaxSampled="1.67772e+07" YAvgSampled="-619.351" Offset="16" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="15000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\foc.c" DrawStyle="0" NameWithParents=".s_foc.UqRef" />
+            </Symbol>
+            <Symbol>
+                <Options Name="IcPre" Address="0x20000948" Type="int" TypeID="12" Size="4" GraphColorRed="0" GraphColorGreen="255" GraphColorBlue="255" YMinSampled="-855" YMaxSampled="1.67772e+07" YAvgSampled="577.674" Offset="20" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="500" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\foc.c" DrawStyle="0" NameWithParents=".s_foc.IcPre" />
+            </Symbol>
+            <Symbol>
+                <Options Name="IbPre" Address="0x20000944" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="255" YMinSampled="-2.14748e+09" YMaxSampled="1.67772e+07" YAvgSampled="-24245.4" Offset="24" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="500" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\foc.c" DrawStyle="0" NameWithParents=".s_foc.IbPre" />
+            </Symbol>
+            <Symbol>
+                <Options Name="IaPre" Address="0x20000940" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="0" YMinSampled="-804" YMaxSampled="1.67772e+07" YAvgSampled="579.744" Offset="28" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="500" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\foc.c" DrawStyle="0" NameWithParents=".s_foc.IaPre" />
+            </Symbol>
+        </SelectedSymbols>
+    </Project>
+</JScopeProject>

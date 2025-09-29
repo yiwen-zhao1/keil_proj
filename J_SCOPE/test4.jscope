@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<JScopeProject>
+    <FileVersion major="1" minor="1" />
+    <Project>
+        <Configuration>
+            <JLink>
+                <Options Connection="1" IsRTTSession="0" IsRTTWithTimeStamp="0" SamplingPeriod="1" SerialNo="0" JTAG_IRPre="0" JTAG_DRPre="0" IP="" TargetDevice="GD32F303CB" TargetInterface="SWD" InterfaceSpeed="4000" />
+            </JLink>
+            <ElfFile Name="E:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj\Objects\22166-p11.axf" />
+            <Scope>
+                <Options TimeResolutionUs="1000000" />
+            </Scope>
+            <Trigger>
+                <Options Level="0" Symbol="currentSpeed" On="0" Auto="0" Rise="0" Fall="0" />
+            </Trigger>
+        </Configuration>
+        <Windows>
+            <Graph Show="1" />
+            <Watch Show="1" />
+        </Windows>
+        <SelectedSymbols>
+            <Symbol>
+                <Options Name="startSpeed" Address="0x200000D8" Type="float" TypeID="1" Size="4" GraphColorRed="0" GraphColorGreen="0" GraphColorBlue="255" YMinSampled="-6960" YMaxSampled="2.18363e+21" YAvgSampled="1.55708e+16" Offset="4" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="5000" MaxValue="-2147483648" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".curveSpeed.startSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="currentSpeed" Address="0x200000DC" Type="float" TypeID="1" Size="4" GraphColorRed="0" GraphColorGreen="255" GraphColorBlue="0" YMinSampled="-6960" YMaxSampled="6960" YAvgSampled="-875.431" Offset="8" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="5000" MaxValue="-2147483648" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".curveSpeed.currentSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="targetSpeed" Address="0x200000E0" Type="float" TypeID="1" Size="4" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="0" YMinSampled="-6960" YMaxSampled="6960" YAvgSampled="-660.818" Offset="12" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="5000" MaxValue="-2147483648" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".curveSpeed.targetSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="targetSpeed" Address="0x20000A54" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="255" GraphColorBlue="127" YMinSampled="-6960" YMaxSampled="6960" YAvgSampled="-1019.26" Offset="16" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="5000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".stMotorCtrl.targetSpeed" />
+            </Symbol>
+        </SelectedSymbols>
+    </Project>
+</JScopeProject>

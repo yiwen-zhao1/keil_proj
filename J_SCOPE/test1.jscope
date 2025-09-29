@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<JScopeProject>
+    <FileVersion major="1" minor="1" />
+    <Project>
+        <Configuration>
+            <JLink>
+                <Options Connection="1" IsRTTSession="0" IsRTTWithTimeStamp="0" SamplingPeriod="1" SerialNo="0" JTAG_IRPre="0" JTAG_DRPre="0" IP="" TargetDevice="GD32F303CB" TargetInterface="SWD" InterfaceSpeed="4000" />
+            </JLink>
+            <ElfFile Name="E:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj\Objects\22166-p11.axf" />
+            <Scope>
+                <Options TimeResolutionUs="1000000" />
+            </Scope>
+            <Trigger>
+                <Options Level="0" Symbol="targetSpeed" On="0" Auto="0" Rise="0" Fall="0" />
+            </Trigger>
+        </Configuration>
+        <Windows>
+            <Graph Show="1" />
+            <Watch Show="1" />
+        </Windows>
+        <SelectedSymbols>
+            <Symbol>
+                <Options Name="targetSpeed" Address="0x20000A08" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="0" YMinSampled="-6900" YMaxSampled="1.68428e+07" YAvgSampled="56.9899" Offset="4" ShowInGraph="0" YOffset="0" IsAutoConfig="0" YResolution="3000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".stMotorCtrl.targetSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="s_tagetSpeed" Address="0x20000124" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="170" GraphColorBlue="255" YMinSampled="-1.07372e+09" YMaxSampled="2.14747e+09" YAvgSampled="3886.31" Offset="8" ShowInGraph="0" YOffset="0" IsAutoConfig="0" YResolution="10000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".s_tagetSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="mSpeedRpm" Address="0x200009B0" Type="volatile int" TypeID="12" Size="4" GraphColorRed="0" GraphColorGreen="255" GraphColorBlue="0" YMinSampled="-2.14748e+09" YMaxSampled="2.14748e+09" YAvgSampled="1705.44" Offset="12" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="3000" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\hall.c" DrawStyle="0" NameWithParents=".s_hall.mSpeedRpm" />
+            </Symbol>
+            <Symbol>
+                <Options Name="FilterCnt" Address="0x2000011C" Type="int" TypeID="12" Size="4" GraphColorRed="170" GraphColorGreen="170" GraphColorBlue="127" YMinSampled="-2.14748e+09" YMaxSampled="1.67772e+07" YAvgSampled="-31656" Offset="16" ShowInGraph="0" YOffset="0" IsAutoConfig="0" YResolution="1" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\hall.c" DrawStyle="0" NameWithParents=".s_aveSpeedRPM.FilterCnt" />
+            </Symbol>
+            <Symbol>
+                <Options Name="FilterAve" Address="0x20000120" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="255" GraphColorBlue="0" YMinSampled="-7421" YMaxSampled="2.14748e+09" YAvgSampled="3693.71" Offset="20" ShowInGraph="0" YOffset="0" IsAutoConfig="0" YResolution="1" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\hall.c" DrawStyle="0" NameWithParents=".s_aveSpeedRPM.FilterAve" />
+            </Symbol>
+            <Symbol>
+                <Options Name="UdRef" Address="0x20000978" Type="int" TypeID="12" Size="4" GraphColorRed="0" GraphColorGreen="0" GraphColorBlue="255" YMinSampled="-2.14748e+09" YMaxSampled="5.3687e+08" YAvgSampled="-8768.54" Offset="24" ShowInGraph="0" YOffset="0" IsAutoConfig="0" YResolution="1" MaxValue="2147483647" File="e:\SVN\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\foc.c" DrawStyle="0" NameWithParents=".s_foc.UdRef" />
+            </Symbol>
+        </SelectedSymbols>
+    </Project>
+</JScopeProject>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<JScopeProject>
+    <FileVersion major="1" minor="1" />
+    <Project>
+        <Configuration>
+            <JLink>
+                <Options Connection="1" IsRTTSession="0" IsRTTWithTimeStamp="0" IsRTTPlus="0" SamplingPeriod="100" SerialNo="0" JTAG_IRPre="0" JTAG_DRPre="0" IP="" TargetDevice="GD32F303CBT6" TargetInterface="SWD" InterfaceSpeed="4000" />
+            </JLink>
+            <ElfFile Name="E:\HALL\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj\Objects\22166-p11.axf" />
+            <Scope>
+                <Options TimeResolutionUs="0" />
+            </Scope>
+            <Trigger>
+                <Options Level="0" Symbol="virtualSpeed" On="0" Auto="0" Rise="0" Fall="0" />
+            </Trigger>
+        </Configuration>
+        <Windows>
+            <Graph Show="0" />
+            <Watch Show="0" />
+        </Windows>
+        <SelectedSymbols>
+            <Symbol>
+                <Options Name="virtualSpeed" Address="0x20000A3C" Type="int" TypeID="12" Size="4" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="0" YMinSampled="6960" YMaxSampled="6960" YAvgSampled="6960" Offset="4" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="5000" MaxValue="2147483647" File="e:\HALL\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".stMotorCtrl.virtualSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="realSpeed" Address="0x20000A40" Type="int" TypeID="12" Size="4" GraphColorRed="0" GraphColorGreen="255" GraphColorBlue="0" YMinSampled="6881" YMaxSampled="6998" YAvgSampled="6934.89" Offset="8" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="5000" MaxValue="2147483647" File="e:\HALL\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/motor_ctrl/source\motor_control.c" DrawStyle="0" NameWithParents=".stMotorCtrl.realSpeed" />
+            </Symbol>
+            <Symbol>
+                <Options Name="adcVbus" Address="0x20000940" Type="short" TypeID="11" Size="2" GraphColorRed="0" GraphColorGreen="0" GraphColorBlue="255" YMinSampled="1217" YMaxSampled="1231" YAvgSampled="1223.07" Offset="14" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="500" MaxValue="32767" File="e:\HALL\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/device/adapter/source\adc.c" DrawStyle="0" NameWithParents=".s_adcValue.adcVbus" />
+            </Symbol>
+            <Symbol>
+                <Options Name="errCode" Address="0x20000A10" Type="enum ERROR_ENUM" TypeID="6" Size="1" GraphColorRed="255" GraphColorGreen="0" GraphColorBlue="0" YMinSampled="0" YMaxSampled="0" YAvgSampled="0" Offset="16" ShowInGraph="1" YOffset="0" IsAutoConfig="0" YResolution="1" MaxValue="255" File="e:\HALL\04 Coding\01 Code\01 truck\gd32f303xx\keil_proj/../code/application/source\errdeal.c" DrawStyle="0" NameWithParents=".s_rollError.errCode" />
+            </Symbol>
+        </SelectedSymbols>
+    </Project>
+</JScopeProject>
